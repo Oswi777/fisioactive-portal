@@ -1,0 +1,29 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - develop
+
+jobs:
+  validate-repository:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate required files
+        run: |
+          test -f AGENTS.md
+          test -f README.md
+          test -f .gitignore
+          test -f .env.example
+          test -f SECURITY.md
+          test -f CONTRIBUTING.md
+          test -f CHANGELOG.md
+
+      - name: Placeholder for future build and tests
+        run: echo "Configure stack-specific lint, tests and build after frontend/backend initialization."

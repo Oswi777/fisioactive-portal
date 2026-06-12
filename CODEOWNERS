@@ -1,0 +1,21 @@
+# Global repository owner
+* @elosvi.oa
+
+# Critical Codex instructions
+/AGENTS.md @elosvi.oa
+
+# Security and privacy
+/SECURITY.md @elosvi.oa
+/docs/SECURITY_AND_PRIVACY.md @elosvi.oa
+/docs/CLINICAL_RULES.md @elosvi.oa
+/docs/AUDIT_LOGGING.md @elosvi.oa
+
+# Architecture and database
+/docs/ARCHITECTURE.md @elosvi.oa
+/docs/DATABASE_DESIGN.md @elosvi.oa
+/database/ @elosvi.oa
+
+# Application areas
+/backend/ @elosvi.oa
+/frontend/ @elosvi.oa
+/infrastructure/ @elosvi.oa

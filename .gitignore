@@ -1,0 +1,73 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+vendor/
+.venv/
+venv/
+.envrc
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+coverage/
+.cache/
+.turbo/
+
+# Logs
+*.log
+logs/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Databases and local storage
+*.sqlite
+*.sqlite3
+*.db
+*.dump
+*.backup
+
+# Uploaded/private files
+media/
+uploads/
+storage/private/
+storage/uploads/
+storage/pdfs/
+
+# Secrets and certificates
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# Docker local volumes
+.docker-data/
+postgres-data/
+redis-data/

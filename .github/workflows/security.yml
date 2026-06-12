@@ -1,0 +1,27 @@
+name: Security Checks
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+      - develop
+
+jobs:
+  secret-safety-check:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Ensure .env is not committed
+        run: |
+          if git ls-files | grep -E '(^|/)\.env$'; then
+            echo "Error: .env file must not be committed."
+            exit 1
+          fi
+          echo "No committed .env file found."
+
+      - name: Placeholder for future SAST/dependency checks
+        run: echo "Configure dependency review, code scanning and stack-specific security checks after project initialization."
